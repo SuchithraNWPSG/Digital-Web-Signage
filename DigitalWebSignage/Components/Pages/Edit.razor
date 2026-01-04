@@ -1,0 +1,108 @@
+﻿@page "/edit"
+@rendermode InteractiveServer
+
+@using System.IO
+@using Microsoft.AspNetCore.Components.Forms
+
+<PageTitle>Edit</PageTitle>
+
+<div class="card">
+    <div class="card-body border-0">
+        <h4 class="card-title text-sm-start text-center mb-4">Signage Edit</h4>
+
+        <div class="row">
+            <div class="row col-6">
+                <div class="col-6">
+                    <div class="col-sm mb-3">
+                        <label class="form-label">Currency Rate</label>
+                        <input type="text" class="form-control text-center">
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="col-sm mb-3">
+                        <label class="form-label">Advertising Image</label>
+                        <div class="input-group">
+                            <InputFile multiple class="form-control" id="inputGroupFile04" aria-describedby="inputGroupFileAddon04" aria-label="Upload" OnChange="HandleFileSelection" />
+                            <button class="btn btn-primary" type="button" id="inputGroupFileAddon04">Upload</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row col-6">
+                <div class="col-8">
+                    <div class="col-sm mb-3">
+                        <label class="form-label">Video Source Link</label>
+                        <input type="text" class="form-control">
+                    </div>
+                </div>
+
+                <div class="col-4">
+                    <div class="col-sm mb-3">
+                        <label class="form-label">Pre Select</label>
+                        <select class="form-select">
+                            <option value="1">Hiru TV</option>
+                            <option value="2">Derana TV</option>
+                            <option value="3">Sirasa TV</option>
+                            <option value="4">ITN</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row col-6">
+                <div class="col-sm mb-3">
+                    <label class="form-label">Information Label</label>
+                    <textarea class="form-control mb-1" style="resize: none;" rows="2"></textarea>
+                </div>
+            </div>
+
+            <div class="row col-6">
+                <div class="col-6">
+                    <div class="col-sm align-items-center mb-3">
+                        <label class="form-label">Font Style</label>
+                        <select class="form-select">
+                            <option>Font Style 1</option>
+                            <option>Font Style 2</option>
+                            <option>Font Style 3</option>
+                            <option>Font Style 4</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="col-6">
+                    <div class="col-sm align-items-center mb-3">
+                        <label class="form-label">Text Speed</label>
+                        <div class="input-group">
+                            <button class="btn btn-secondary input-group-text"><i class="bi bi-dash-lg"></i></button>
+                            <input type="text" class="form-control text-center" placeholder="5">
+                            <button class="btn btn-secondary input-group-text"><i class="bi bi-plus-lg"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-fluid text-end pe-5">
+            <button class="btn btn-primary">Update</button>
+        </div>
+
+        <hr class="hr mt-4 mb-4" />
+
+        <div class="container-fluid pe-5" style="height: 550px;">
+            <iframe class="w-100 h-100" src="https://localhost:7107/SignageDisplay"
+                    allow="autoplay; encrypted-media"
+                    allowfullscreen="1"
+                    frameborder="0"></iframe>
+        </div>
+
+    </div>
+</div>
+
+@code {
+    private void HandleFileSelection()
+    {
+        
+    }
+}

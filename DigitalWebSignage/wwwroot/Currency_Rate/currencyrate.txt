@@ -1,0 +1,6 @@
+﻿namespace DigitalWebSignage.wwwroot.Currency_Rate
+{
+    public class currencyrate
+    {
+    }
+}

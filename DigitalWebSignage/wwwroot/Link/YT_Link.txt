@@ -1,0 +1,6 @@
+﻿namespace DigitalWebSignage.wwwroot.Link
+{
+    public class YT_Link
+    {
+    }
+}
